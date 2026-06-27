@@ -5,7 +5,7 @@ NIFTY 50 universe. It scrapes alternative + fundamental data, screens stocks on 
 **technical momentum** model, sizes positions under an explicit **capital-allocation / risk**
 framework, **paper-trades** the resulting signals, and emails a daily **HTML report**.
 
-> ⚠️ **Paper trading only.** No real orders are ever placed. This is a research / portfolio
+> **Paper trading only.** No real orders are ever placed. This is a research / portfolio
 > project, not investment advice.
 
 ---
