@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algotrader"
+version = "1.0.0"
+description = "Low-frequency algorithmic trading bot: scrapes data, screens equities on momentum + fundamentals, paper-trades, and emails daily reports."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Common" }]
+dependencies = [
+    "pandas>=1.5",
+    "numpy>=1.23",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "requests>=2.28",
+    "beautifulsoup4>=4.11",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+live = ["yfinance>=0.2.30"]
+scrape = ["selenium>=4.10"]
+dev = ["pytest>=7.0", "pytest-cov>=4.0"]
+
+[project.scripts]
+algotrader = "algotrader.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["algotrader*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,48 @@
+# AlgoTrader configuration. Env vars (via .env) override secrets; this file holds strategy params.
+
+universe:
+  name: "NIFTY50"
+  csv: "config/nifty50.csv"      # bundled; column SYMBOL (NSE tickers, ".NS" appended for yfinance)
+
+data:
+  period: "6mo"                  # history window for indicator calc
+  cache_dir: "data/cache"
+  source: "yfinance"             # yfinance | synthetic (synthetic = offline demo)
+
+capital:
+  total: 100.0                   # abstract units (scale to your currency)
+  momentum_fraction: 0.50        # half of book to momentum sleeve
+  deployable_fraction: 0.60      # of the momentum sleeve, how much is deployable
+  max_per_stock_fraction: 0.05   # cap per name, fraction of momentum sleeve
+  max_positions: 15
+
+strategy:
+  momentum:
+    min_quality_score: 3         # of 4 quality checks
+    min_volume_ratio: 1.0        # relative volume filter
+    weights:                     # indicator weights in the composite score
+      roc_10: 0.10
+      roc_20: 0.05
+      roc_50: 0.03
+      rsi: 0.13
+      adx: 0.13
+      cci: 0.13
+      macd: 0.13
+      volume: 0.30
+  risk:
+    stop_loss_pct: 0.05          # 5% hard stop
+    take_profit_pct: 0.20        # 20% target
+    rsi_exit_overbought: 80
+    adx_exit_weak: 20
+
+fundamentals:
+  use_institutional_signal: true # Renaissance 13F new-position tilt
+  use_filings_signal: true       # NSE corporate filings sentiment
+
+alerts:
+  email:
+    enabled: true
+    subject_prefix: "[AlgoTrader]"
+
+paper:
+  state_file: "data/runtime/portfolio.json"

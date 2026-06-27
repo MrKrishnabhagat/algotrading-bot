@@ -1,0 +1,51 @@
+SYMBOL,NAME,SECTOR
+RELIANCE,Reliance Industries,Energy
+TCS,Tata Consultancy Services,IT
+HDFCBANK,HDFC Bank,Financials
+ICICIBANK,ICICI Bank,Financials
+INFY,Infosys,IT
+HINDUNILVR,Hindustan Unilever,FMCG
+ITC,ITC,FMCG
+SBIN,State Bank of India,Financials
+BHARTIARTL,Bharti Airtel,Telecom
+KOTAKBANK,Kotak Mahindra Bank,Financials
+LT,Larsen & Toubro,Industrials
+AXISBANK,Axis Bank,Financials
+HCLTECH,HCL Technologies,IT
+BAJFINANCE,Bajaj Finance,Financials
+ASIANPAINT,Asian Paints,Materials
+MARUTI,Maruti Suzuki,Auto
+SUNPHARMA,Sun Pharmaceutical,Pharma
+TITAN,Titan Company,Consumer
+ULTRACEMCO,UltraTech Cement,Materials
+WIPRO,Wipro,IT
+NESTLEIND,Nestle India,FMCG
+ONGC,Oil & Natural Gas Corp,Energy
+NTPC,NTPC,Power
+POWERGRID,Power Grid Corp,Power
+TATAMOTORS,Tata Motors,Auto
+TATASTEEL,Tata Steel,Materials
+JSWSTEEL,JSW Steel,Materials
+ADANIENT,Adani Enterprises,Diversified
+ADANIPORTS,Adani Ports & SEZ,Industrials
+COALINDIA,Coal India,Energy
+BAJAJFINSV,Bajaj Finserv,Financials
+HDFCLIFE,HDFC Life Insurance,Insurance
+SBILIFE,SBI Life Insurance,Insurance
+GRASIM,Grasim Industries,Materials
+BRITANNIA,Britannia Industries,FMCG
+EICHERMOT,Eicher Motors,Auto
+DRREDDY,Dr Reddys Laboratories,Pharma
+CIPLA,Cipla,Pharma
+DIVISLAB,Divis Laboratories,Pharma
+TECHM,Tech Mahindra,IT
+HEROMOTOCO,Hero MotoCorp,Auto
+INDUSINDBK,IndusInd Bank,Financials
+BAJAJ-AUTO,Bajaj Auto,Auto
+HINDALCO,Hindalco Industries,Materials
+TATACONSUM,Tata Consumer Products,FMCG
+APOLLOHOSP,Apollo Hospitals,Healthcare
+BPCL,Bharat Petroleum,Energy
+M&M,Mahindra & Mahindra,Auto
+LTIM,LTIMindtree,IT
+SHRIRAMFIN,Shriram Finance,Financials
