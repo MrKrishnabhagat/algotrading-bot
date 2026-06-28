@@ -6,6 +6,6 @@ requests>=2.28
 beautifulsoup4>=4.11
 openpyxl>=3.1
 # Optional (install as needed):
-# yfinance>=0.2.30      # live market data
-# selenium>=4.10        # NSE filings scraper (headless Chrome)
-# pytest>=7.0           # tests
+# yfinance>=0.2.30     
+# selenium>=4.10        
+# pytest>=7.0       
